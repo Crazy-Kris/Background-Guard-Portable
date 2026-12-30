@@ -1,0 +1,25 @@
+# Build artifacts (release assets are published on GitHub Releases)
+BackgroundGuard.exe
+*.exe
+*.zip
+*.syso
+SHA256SUMS.txt
+dist/
+
+# Local app state
+BackgroundGuard.settings.json
+*.settings.json
+*.log
+
+# Concept / scratch images (the published screenshot is docs/screenshot.png)
+concept-*.webp
+ui-screenshot-*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
